@@ -1,16 +1,20 @@
-'use client';
-import React from 'react';
+'use client'
 
-import { Layout, Menu, theme } from 'antd';
+import AdminCard from "@/components/admin/admin.card";
 
-const Dashboard = () =>{
-
+const DashboardPage = () => {
 
     return (
-<div>Dashboard Page</div>
+        <div>
+            <AdminCard />
+        </div>
     )
 }
-export default Dashboard;
+
+export default DashboardPage;
+
+
+
 
 
 

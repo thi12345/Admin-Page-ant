@@ -1,8 +1,9 @@
 const ManageProductPage = () => {
     return (
         <div>
-            ManageProductPage
+            ManageProductPage page
         </div>
     )
 }
+
 export default ManageProductPage;
